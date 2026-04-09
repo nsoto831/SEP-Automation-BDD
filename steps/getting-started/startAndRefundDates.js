@@ -19,5 +19,9 @@ Then("refund dates are displayed", async function () {
 });
 
 Then("refund dates are correct", async function () {
-
+  //TODO
+  await expect(startApplicationPage.refundEndDate).toHaveText(
+    productInfo.refundEndDate
+  );
 });
+
